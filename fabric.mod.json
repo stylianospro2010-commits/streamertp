@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "streamertp",
+  "version": "1.0.0",
+  "name": "TP Macro",
+  "description": "Timed macros that send a command or chat text on repeat, with a toggle key for each.",
+  "authors": ["samouros samouridiou"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.streamertp.StreamerTpClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
