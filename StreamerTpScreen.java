@@ -241,7 +241,7 @@ public class StreamerTpScreen extends Screen {
         super.render(context, mouseX, mouseY, delta);
 
         int cx = this.width / 2;
-        drawLeft(context, "TP MACRO", left, 9, 0xFFFFAA00);
+        drawLeft(context, "TP MACRO v2", left, 9, 0xFFFFAA00);
         drawLeft(context, "Set a timer, press Enable, it sends on repeat.", left, 21, 0xFFAAAAAA);
 
         drawLeft(context, "Name", nameX, LIST_TOP - 11, 0xFFAAAAAA);
